@@ -42,18 +42,20 @@
     <section>
       <h2>Inquiry &amp; Pre-Order Request Form</h2>
       <p>Please submit pre-orders at least 48 hours prior to your desired pickup date. Our team will confirm availability by email.</p>
-
-      <form action="#" method="post">
+      <p id="storage-notice"></p>
+      <form id="inquiry-form" action="#" method="post" novalidate>
         <fieldset>
           <legend>Customer Contact Details</legend>
           <p>
             <label for="customer-name">Full Name (required):</label>
             <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="e.g., Jordan Taylor">
           </p>
+          <p id="name-error" class="error-message" role="alert"></p>
           <p>
             <label for="customer-email">Email Address (required):</label>
             <input type="email" id="customer-email" name="customer_email" required placeholder="e.g., jordan@example.com">
           </p>
+          <p id="email-error" class="error-message" role="alert"></p>
         </fieldset>
 
         <fieldset>
@@ -71,10 +73,12 @@
             <label for="pickup-date">Requested Pickup Date (required):</label>
             <input type="date" id="pickup-date" name="pickup_date" required>
           </p>
+          <p id="date-error" class="error-message" role="alert"></p>
           <p>
             <label for="item-details">Item Details &amp; Quantities (required):</label>
             <textarea id="item-details" name="item_details" rows="4" required minlength="10" placeholder="List the loaves, pastries, or cake flavors and quantities you would like..."></textarea>
           </p>
+          <p id="details-error" class="error-message" role="alert"></p>
           <p>
             <label for="allergy-notes">Allergy Notes (if applicable):</label>
             <textarea id="allergy-notes" name="allergy_notes" rows="3" placeholder="Let us know about nut, dairy, sesame, or other food allergies..."></textarea>
@@ -84,6 +88,7 @@
         <p>
           <button type="submit">Submit Request</button>
         </p>
+        <p id="form-status" role="status"></p>
       </form>
     </section>
   </main>
@@ -92,5 +97,7 @@
     <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
     <p>418 North Star Avenue, Minneapolis, MN 55401 | (612) 555-0194</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
