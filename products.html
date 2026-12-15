@@ -28,12 +28,20 @@
   </header>
 
   <main>
+    <section id="favorites-tracker" aria-label="Pre-Order Favorites Tracker">
+      <h2>Pre-Order Favorites (<span id="favorites-count">0</span>)</h2>
+      <p>Save items you want to pre-order or ask about, then head to <a href="contact.html">Contact &amp; Pre-Orders</a> with your list ready.</p>
+      <ul id="favorites-list"></ul>
+      <button type="button" id="clear-favorites-btn">Clear Saved List</button>
+    </section>
+
     <section>
       <h2>Signature Loaf</h2>
       <figure>
         <img src="bakery-signature-loaf.jpg" alt="Round scored artisan sourdough signature loaf dusted with flour on a cooling rack" width="520">
         <figcaption>Our Signature North Star Country Sourdough ($8.50 – $10.00), naturally leavened for 24 hours and baked on stone.</figcaption>
       </figure>
+      <button type="button" class="fav-btn" data-id="sourdough">Save to Pre-Order List</button>
     </section>
 
     <section>
@@ -43,14 +51,17 @@
         <article class="card">
           <h3>Rustic French Baguette ($4.50 – $5.50)</h3>
           <p>Crisp golden crust with a light, open interior, baked twice daily for lunch and dinner tables.</p>
+          <button type="button" class="fav-btn" data-id="baguette">Save to Pre-Order List</button>
         </article>
         <article class="card">
           <h3>Seeded Multigrain Hearth Loaf ($8.50 – $10.50)</h3>
           <p>Hearty whole wheat dough folded with toasted sunflower, flax, and sesame seeds.</p>
+          <button type="button" class="fav-btn" data-id="sourdough">Save to Pre-Order List</button>
         </article>
         <article class="card">
           <h3>Rosemary Olive Oil Focaccia ($9.00 – $11.00)</h3>
           <p>Soft, dimpled flatbread topped with fresh garden rosemary, flaky sea salt, and extra-virgin olive oil.</p>
+          <button type="button" class="fav-btn" data-id="baguette">Save to Pre-Order List</button>
         </article>
       </div>
     </section>
@@ -61,37 +72,33 @@
         <article class="card">
           <h3>Classic Butter Croissant ($4.25 – $5.00)</h3>
           <p>Twenty-seven delicate layers of cultured butter pastry baked to a deep golden flake.</p>
+          <button type="button" class="fav-btn" data-id="croissant">Save to Pre-Order List</button>
         </article>
         <article class="card">
-          <h3>Cardamom Morning Bun ($4.75 – $5.50)</h3>
-          <p>Swirled croissant dough coated in freshly ground cardamom sugar and orange zest.</p>
+          <h3>Maple Pecan Cinnamon Roll ($5.25)</h3>
+          <p>Swirled brioche dough with warm cinnamon, toasted pecans, and pure maple glaze.</p>
+          <button type="button" class="fav-btn" data-id="cinnamon-roll">Save to Pre-Order List</button>
         </article>
         <article class="card">
-          <h3>Seasonal Berry Danish ($5.00 – $6.00)</h3>
-          <p>Flaky pastry shell filled with vanilla bean pastry cream and local orchard berries.</p>
+          <h3>Seasonal Berry Tart ($6.50)</h3>
+          <p>Crisp shortcrust shell filled with vanilla pastry cream and fresh seasonal berries.</p>
+          <button type="button" class="fav-btn" data-id="berry-tart">Save to Pre-Order List</button>
         </article>
       </div>
     </section>
 
     <section>
-      <h2>Celebration &amp; Event Cakes ($42.00 – $85.00)</h2>
+      <h2>Celebration Cakes</h2>
       <div class="card-grid">
         <article class="card">
-          <h3>Vanilla Bean &amp; Berry Layer Cake ($42.00 – $75.00)</h3>
-          <p>Three layers of tender buttermilk sponge with whipped mascarpone frosting and fresh berry compote.</p>
-        </article>
-        <article class="card">
-          <h3>Dark Chocolate Espresso Torte ($45.00 – $85.00)</h3>
-          <p>Rich cocoa cake layered with silky espresso ganache, ideal for birthdays and dinner parties.</p>
+          <h3>Vanilla Bean Celebration Cake ($38.00)</h3>
+          <p>Three-layer sponge finished with whipped vanilla bean buttercream for birthdays and gatherings.</p>
+          <button type="button" class="fav-btn" data-id="celebration-cake">Save to Pre-Order List</button>
         </article>
       </div>
-      <p style="margin-top: 1rem;">Ready to place an advance order for pickup? Submit your request on our <a href="contact.html">Contact &amp; Pre-Orders page</a>.</p>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
-    <p>418 North Star Avenue, Minneapolis, MN 55401 | (612) 555-0194</p>
-  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
